@@ -79,7 +79,7 @@ Fig13.
 
 ### * **Arduino:**
 Arduino is an open-source platform which is used for making electronics projects. Arduino consists of both a hardware programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on the computer, used to write and upload computer code to the hardware.
-A common example of Arduino board is the Arduino Uno. It consists of ATmega328- a 28 pin microcontroller.
+A common example of Arduino board is the Arduino Uno. It consists of ATmega328- a 28 pin microcontroller. [4.1]
 ![](https://www.elprocus.com/wp-content/uploads/2013/08/Arduino-Pin-Diagram.jpg)
 Fig14.
 An Arduino Uno consists of 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header and a reset button.
@@ -94,12 +94,12 @@ An Arduino Uno consists of 14 digital input/output pins (of which 6 can be used 
 
 4. ARef: It provides reference to the analog inputs
 
-5. Reset: It resets the microcontroller when it is low.
+5. Reset: It resets the microcontroller when it is low. [4.2]
 
 ### * **Stepper Motor:**
 A stepper motor is an electro-mechanical device which converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any field mechanism. Stepper motors are equivalent to switched reluctance motors.
 The stepper motor uses the principle of magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles and the rotor has six poles.
-Stepper motors operate differently from DC brush motors, which rotate when voltage is applied to their terminals. While Stepper motors effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit like a microcontroller.
+Stepper motors operate differently from DC brush motors, which rotate when voltage is applied to their terminals. While Stepper motors effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit like a microcontroller.[4.3]
 ![](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Working-of-Hybrid-Stepper-Motor.jpg)
 Fig15.
 ### Subcomponents of Stepper Motor:
@@ -113,15 +113,15 @@ There are mainly three types of stepper motor drivers, i.e., Digital, Analog, an
 
 3. Power Supply Unit
 A stepper motor requires a voltage ranging from 5V to 12V and current ranging from 100mA to 400mA. Power supply unit is designed as per the motor specifications.
-It is vital that the power must be controlled so that fluctuations in speed and torque can be regulated.
+It is vital that the power must be controlled so that fluctuations in speed and torque can be regulated. [4.4]
 
 ### * **Servo Motor:**
-A servo motor is an electrical device which can push or rotate an object with great precision at specific angles or distances. It is made up of simple motor which work on servo mechanism. If motor is DC powered then it is called DC servo motor and if it is AC powered motor then it is called AC servo motor. A very high torque servo motor is obtained in a small and light weight packages. Due to these features they find many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
+A servo motor is an electrical device which can push or rotate an object with great precision at specific angles or distances. It is made up of simple motor which work on servo mechanism. If motor is DC powered then it is called DC servo motor and if it is AC powered motor then it is called AC servo motor. A very high torque servo motor is obtained in a small and light weight packages. Due to these features they find many applications like toy car, RC helicopters and planes, Robotics, Machine etc.[4.5]
 ![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
 Fig16.
 ### Subcomponents of Servo Motor:
 1. Servo Controller:
-The control circuitry consists a motion controller which generates the motion profile for the motor and a motor drive which supplies power to the motor based on the commands from the motion controller. Servo systems are closed-loop systems which have some benefits over open-loop systems and they improve transient response times, reduce steady state errors and reduce system sensitivity to load parameters.
+The control circuitry consists a motion controller which generates the motion profile for the motor and a motor drive which supplies power to the motor based on the commands from the motion controller. Servo systems are closed-loop systems which have some benefits over open-loop systems and they improve transient response times, reduce steady state errors and reduce system sensitivity to load parameters. [4.6]
 
 2. Output Sensor: This basically consist of encoders sensors which notifies the driver of the speed and the position of 
                   the motor.   
@@ -135,13 +135,26 @@ The magnetometer works on the principle that the magnetic flux of the coil depen
 Fig17.
 
 # Reference and citations:
-*Article title- An Operation Space Approach to Robotic Excavation.
+* Article title- An Operation Space Approach to Robotic Excavation.
  Author -Sanjiv Singh(Robotics Institute ,Pittsburgh ).
 
-*[Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
+* [Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
          Uncertainity.The international Journal of Robotics Research
          ,Vol 7.Feb.1998.
 
-[Winterkorn]- H. Winterkorn & H. Fang, Editors,
+* [Winterkorn]- H. Winterkorn & H. Fang, Editors,
           Foundation Engineering Handbook,
           Van Nostrand Reinhold Company,1975.
+
+
+* [4.1] https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+
+* [4.2]  https://www.elprocus.com/arduino-basics-and-design/
+
+* [4.3] https://www.elprocus.com/stepper-motor-types-advantages-applications/
+
+* [4.4] https://www.electricaleasy.com/2017/09/componenets-stepper-motor-drive.html
+
+* [4.5]  https://circuitdigest.com/article/servo-motor-basics
+
+* [4.6] https://kamanautomation.com/info-center/supplier-resources/what-is-a-servo-controller/
