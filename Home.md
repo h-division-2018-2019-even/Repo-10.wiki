@@ -73,3 +73,53 @@ Fig12.
 Fig13.
 * **Remote Controlled Hydraulic Excavator/JCB:** The framework is of strong cardboard and the movements are based on the principle of hydraulic pressure.
 
+## Components:
+
+### * **Arduino:**
+Arduino is an open-source platform which is used for making electronics projects. Arduino consists of both a hardware programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on the computer, used to write and upload computer code to the hardware.
+A common example of Arduino board is the Arduino Uno. It consists of ATmega328- a 28 pin microcontroller.
+![](https://www.elprocus.com/wp-content/uploads/2013/08/Arduino-Pin-Diagram.jpg)
+Fig14.
+An Arduino Uno consists of 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header and a reset button.
+
+### Subcomponents of Arduino:
+
+1. Power Jack:  Arduino can be powered either from the computer through an USB or an external source like adaptor or a battery. It can work on an internal input of 7V-12V. Power can be applied externally by giving voltage reference through IORef pin.
+
+2. Digital Inputs: It consists of 14 digital inputs/output pins, each of which provide/take up 40mA current. 
+
+3. Analog inputs: There are 6 analog input/output pins and each provides a resolution of 10 bits.
+
+4. ARef: It provides reference to the analog inputs
+
+5. Reset: It resets the microcontroller when it is low.
+
+### * **Stepper Motor:**
+A stepper motor is an electro-mechanical device which converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any field mechanism. Stepper motors are equivalent to switched reluctance motors.
+The stepper motor uses the principle of magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles and the rotor has six poles.
+Stepper motors operate differently from DC brush motors, which rotate when voltage is applied to their terminals. While Stepper motors effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit like a microcontroller.
+![](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Working-of-Hybrid-Stepper-Motor.jpg)
+Fig15.
+### Subcomponents of Stepper Motor:
+1. Stepper Motor Controller
+The first and critical element of the stepper motor is a controller, also known as a pulse generator.
+The controller is used to output pulse commands that are used to move the motor. It can accelerate or decelerate motor speed or can also stop it. It is an essential component in the efficient working of the stepper motor.
+
+2. Stepper Motor Driver
+The second important component is the motor driver. The function of stepper driver is to control the direction and magnitude of current flow into the motor windings. It takes pulses from the controller and calculates when and how motor windings should be energized to generate motion.
+There are mainly three types of stepper motor drivers, i.e., Digital, Analog, and Integrated.
+
+3. Power Supply Unit
+A stepper motor requires a voltage ranging from 5V to 12V and current ranging from 100mA to 400mA. Power supply unit is designed as per the motor specifications.
+It is vital that the power must be controlled so that fluctuations in speed and torque can be regulated.
+
+### * **Servo Motor:**
+A servo motor is an electrical device which can push or rotate an object with great precision at specific angles or distances. It is made up of simple motor which work on servo mechanism. If motor is DC powered then it is called DC servo motor and if it is AC powered motor then it is called AC servo motor. A very high torque servo motor is obtained in a small and light weight packages. Due to these features they find many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
+![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
+Fig16.
+### Subcomponents of Servo Motor:
+1. Servo Controller:
+The control circuitry consists a motion controller which generates the motion profile for the motor and a motor drive which supplies power to the motor based on the commands from the motion controller. Servo systems are closed-loop systems which have some benefits over open-loop systems and they improve transient response times, reduce steady state errors and reduce system sensitivity to load parameters.
+
+2. Output Sensor:
+3. Feedback System:
