@@ -16,7 +16,8 @@ An Excavation Bot is an automated bot which is used to  collect soil, gravels, r
 * Fig.1 A normal jcb machine used to dig and collect soil
          (An example of excavation bot)
 
-Existing solutions:There is variety of excavation bots in the this world right now.Some of them are enlisted below.
+# Existing solutions:
+There is variety of excavation bots in the this world right now.Some of them are enlisted below.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxCXAbJRXnS9etZkepeBej7XduqbHGIcT9Hu4W301LX-ElPNTuLg)
   * Fig.2
