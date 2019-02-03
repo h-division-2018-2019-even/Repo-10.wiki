@@ -75,6 +75,14 @@ Fig12.
 Fig13.
 * **Remote Controlled Hydraulic Excavator/JCB:** The framework is of strong cardboard and the movements are based on the principle of hydraulic pressure.[3.10]
 
+                                     Table 1 Components and its Principles
+|Sl. No.|Components or parts used|Mechanism or working principle identified|Links|
+|---|---|---|---|
+|1.|Arduino|Both Hardware and Software can be programmed and run|https://learn.sparkfun.com/tutorials/what-is-an-arduino/all|
+|2.|Stepper Motor|Converts electrical power to mechanical power by rotating the motor in steps|https://www.elprocus.com/stepper-motor-types-advantages-applications/|
+|3.|Servo Motor|It can push/rotate objects at specific angles and distances|https://circuitdigest.com/article/servo-motor-basics|
+|4.|Accelerometers|The displacement of a small proof mass etched into the silicon surface of the integrated circuit and suspended by small beams|https://sensorwiki.org/sensors/accelerometer|
+|5.|Magnetometers|The magnetic flux of the coil depends upon the orientation of the coil with respect to the magnetic field lines of the earth|https://www.studocu.com/en/document/hogeschool-van-amsterdam/ontwerp-glass-cockpitoud/mandatory-assignments/questions-magnetometer-working-principle/34266/view|
 ## Components:
 
 ### * **Arduino:**
