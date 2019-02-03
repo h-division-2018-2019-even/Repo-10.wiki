@@ -121,5 +121,6 @@ Fig16.
 1. Servo Controller:
 The control circuitry consists a motion controller which generates the motion profile for the motor and a motor drive which supplies power to the motor based on the commands from the motion controller. Servo systems are closed-loop systems which have some benefits over open-loop systems and they improve transient response times, reduce steady state errors and reduce system sensitivity to load parameters.
 
-2. Output Sensor:
+2. Output Sensor: This basically consist of encoders sensors which notifies the driver of the speed and the position of 
+                  the motor.   
 3. Feedback System:
