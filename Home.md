@@ -132,3 +132,14 @@ Magnetometers are very precise measuring instruments that can measure not only t
 The magnetometer works on the principle that the magnetic flux of the coil depends upon the orientation of the coil with respect to the magnetic field lines of the earth.
 ![](https://images-na.ssl-images-amazon.com/images/I/61EhpRjLCyL._SX466_.jpg)
 Fig17.
+
+# Reference and citations:
+*Article title- An Operation Space Approach to Robotic Excavation.
+ Author -Sanjiv Singh(Robotics Institute ,Pittsburgh ).
+*[Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
+         Uncertainity.The international Journal of Robotics Research
+         ,Vol 7.Feb.1998.
+
+[Winterkorn]- H. Winterkorn & H. Fang, Editors,
+          Foundation Engineering Handbook,
+          Van Nostrand Reinhold Company,1975.
