@@ -20,59 +20,59 @@ An Excavation Bot is an automated bot which is used to  collect soil, gravels, r
 There is variety of excavation bots in the this world right now.Some of them are enlisted below.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxCXAbJRXnS9etZkepeBej7XduqbHGIcT9Hu4W301LX-ElPNTuLg)
-  * Fig.2
+  * Fig.2 
 
 * Back hoe-It has a bucket(which function as a hoe)facing the driver.It extracts soil by pulling it towards the driver before lifting.
 *Dragline -Bigger in size and slightly different.Used in large scale application such as mining and in civil engineering ![](http://i.ytimg.com/vi/bkHeRohfAjc/hqdefault.jpg)
 
-   Fig 3. Dragline excavator
+   Fig.3 Dragline excavator
 
 * Suction excavators-They are also known as vacuum excavators.It is used to carry loose soil and debris 
   ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-fIerPaFkYmc5JiM82OyTOFvOB-v3fgNfA3XEB8hdawbTEYf1)
 
-  Fig4. Suction excavators
+  Fig.4 Suction excavators
 
 * Long reach/long arm-They are mostly used for breaking and dismantling walls down and structural crushing.
 
   ![](https://cdn.ironpla.net/i/1100/943/1100943_3787_159_0001.jpg)
 
-   Fig5. Long reach excavator
+   Fig.5 Long reach excavator
 
 * Crawlers and compact excavators-They are used in mining and other heavy work.Because of it they are heavily powered.
                                    They use hydraulics power mechanism. 
    ![](https://sc01.alicdn.com/kf/HTB1eUaHHFXXXXctapXXq6xXFXXX4/201104635/HTB1eUaHHFXXXXctapXXq6xXFXXX4.jpg)
-   Fig6. Crawlers excavators
+   Fig.6 Crawlers excavators
  
 * Power shovels- They are  machines used in sectional excavation such as mining and digging. It consist of a revolving 
                  device, crane with lifting arm, bucket, counter weight and maneuvering controls.
    
   ![](https://theconstructor.org/wp-content/uploads/2011/02/clip_image0024.jpg)
 
-   Fig7. Power shovels
+   Fig.7 Power shovels
    
 ## DIY Projects on Excavation Bot:
 
 * **3D Printed Excavator:** This project is based on a simple hydraulic system, hydraulic pressure is used to move the arms. The body and the structure is made by a 3d printer.[3.1]
 ![](https://cdn.instructables.com/FTU/B2CA/IWWFU2DW/FTUB2CAIWWFU2DW.LARGE.jpg?auto=webp&crop=3:2)
- Fig8.
+ Fig.8 
 * **3D Print Excavator with Arduino RC:** This model has used Arduino Nano with nRF24L01 module for remote controlling. This is enhanced with LED lights hence can be used at night too.[3.2]
 * **Toy Excavator:**  Reference was taken from a real excavator where the crane bucket act like a mechanical shovel dipper. [3.3]
 ![](https://cdn.instructables.com/FFH/FJ4C/ICO0D6GY/FFHFJ4CICO0D6GY.LARGE.jpg?auto=webp)
-Fig9.
+Fig.9 
 * **Remote Controlled Excavator:** The project designer has used components like CTI Controllers that gives fast and smooth movement along with servo motors, diodes and microswitches.The tracks are made up of strong plastic. [3.4]
 ![](https://cdn.instructables.com/FOU/X3MU/HKHOK5JJ/FOUX3MUHKHOK5JJ.LARGE.jpg?auto=webp&width=578)
-Fig10.
+Fig.10 
 * **Using Arduino Uno to power an excavator arm via XBOX360/PS3/Wii controller:** It is controlled by 4 manually operated valves that in turn move 4 pneumatic double acting cylinders. [3.5]
 * **Excavator:** It is an electric miniature excavator that moves small masses of sand, powder etc. from place to another. The electronics and code were simulated on Autodesk Circuits. [3.6] The schematic is shown below:
 ![](https://wiki.aalto.fi/download/attachments/117683661/image2017-3-22%2018%3A22%3A37.png?version=1&modificationDate=1490199760342&api=v2)
-Fig11.
+Fig.11 
 * **Arduino Excavator:** This DIY Model has been made up of five servo motors. It can dig and collect sand at a rate of 876g/h.[3.7]
 * **BLE BOT 9000:** This DIY Project works on the arduino system and it does not have the arms of an excavator but it is the basic framework; a bot that is remote controlled. [3.8]
 ![](https://hackster.imgix.net/uploads/attachments/213636/YNr6JQPVHZ5atKJpo1D7.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
-Fig12.
+Fig.12 
 * **Mini Excavator Remake:** 3D printing is used to make the structure and framework of the model as well as the wheels. Adafruit’s Circuit Playground, a jam-packed with LEDs, sensors, buttons, alligator clip pads has been applied to create the model.[3.9]
 ![](https://assets.pinshape.com/uploads/image/file/106320/container_real-excavator-3d-printing-106320.jpg)
-Fig13.
+Fig.13 
 * **Remote Controlled Hydraulic Excavator/JCB:** The framework is of strong cardboard and the movements are based on the principle of hydraulic pressure.[3.10]
 
                                      Table 1 Components and its Principles
@@ -89,7 +89,7 @@ Fig13.
 Arduino is an open-source platform which is used for making electronics projects. Arduino consists of both a hardware programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on the computer, used to write and upload computer code to the hardware.
 A common example of Arduino board is the Arduino Uno. It consists of ATmega328- a 28 pin microcontroller. [4.1]
 ![](https://www.elprocus.com/wp-content/uploads/2013/08/Arduino-Pin-Diagram.jpg)
-Fig14.
+Fig.14 
 An Arduino Uno consists of 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header and a reset button.
 
 ### Subcomponents of Arduino:
@@ -109,7 +109,7 @@ A stepper motor is an electro-mechanical device which converts electrical power 
 The stepper motor uses the principle of magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles and the rotor has six poles.
 Stepper motors operate differently from DC brush motors, which rotate when voltage is applied to their terminals. While Stepper motors effectively have multiple toothed electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external control circuit like a microcontroller.[4.3]
 ![](https://www.electricaltechnology.org/wp-content/uploads/2016/12/Working-of-Hybrid-Stepper-Motor.jpg)
-Fig15.
+Fig.15 
 ### Subcomponents of Stepper Motor:
 1. Stepper Motor Controller
 The first and critical element of the stepper motor is a controller, also known as a pulse generator.
@@ -126,7 +126,7 @@ It is vital that the power must be controlled so that fluctuations in speed and 
 ### * **Servo Motor:**
 A servo motor is an electrical device which can push or rotate an object with great precision at specific angles or distances. It is made up of simple motor which work on servo mechanism. If motor is DC powered then it is called DC servo motor and if it is AC powered motor then it is called AC servo motor. A very high torque servo motor is obtained in a small and light weight packages. Due to these features they find many applications like toy car, RC helicopters and planes, Robotics, Machine etc.[4.5]
 ![](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
-Fig16.
+Fig.16 
 ### Subcomponents of Servo Motor:
 1. Servo Controller:
 The control circuitry consists a motion controller which generates the motion profile for the motor and a motor drive which supplies power to the motor based on the commands from the motion controller. Servo systems are closed-loop systems which have some benefits over open-loop systems and they improve transient response times, reduce steady state errors and reduce system sensitivity to load parameters. [4.6]
@@ -140,7 +140,7 @@ One of the most common inertial sensors is the accelerometer, a dynamic sensor c
 Magnetometers are very precise measuring instruments that can measure not only the force of magnetic fields created by magnetic materials such as ferromagnets but also sensitive enough to detect the magnetic field of the Earth itself and the very slight fluctuations of the field.
 The magnetometer works on the principle that the magnetic flux of the coil depends upon the orientation of the coil with respect to the magnetic field lines of the earth.
 ![](https://images-na.ssl-images-amazon.com/images/I/61EhpRjLCyL._SX466_.jpg)
-Fig17.
+Fig.17 
 
 # Reference and citations:
 * Article title- An Operation Space Approach to Robotic Excavation.
