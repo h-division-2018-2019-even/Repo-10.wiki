@@ -136,6 +136,7 @@ Fig17.
 # Reference and citations:
 *Article title- An Operation Space Approach to Robotic Excavation.
  Author -Sanjiv Singh(Robotics Institute ,Pittsburgh ).
+
 *[Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
          Uncertainity.The international Journal of Robotics Research
          ,Vol 7.Feb.1998.
