@@ -123,4 +123,11 @@ The control circuitry consists a motion controller which generates the motion pr
 
 2. Output Sensor: This basically consist of encoders sensors which notifies the driver of the speed and the position of 
                   the motor.   
-3. Feedback System:
+3. Feedback System:The Feedback Servos allows to close the outer loop by providing the feedback signal to the microcontroller.
+
+### * Accelerometers and Magnetometers:
+One of the most common inertial sensors is the accelerometer, a dynamic sensor capable of a vast range of sensing. Most accelerometers are Micro-Electro-Mechanical Sensors (MEMS). The basic principle of operation behind the MEMS accelerometer is the displacement of a small proof mass etched into the silicon surface of the integrated circuit and suspended by small beams. Consistent with Newton's second law of motion (F = ma), as an acceleration is applied to the device, a force develops which displaces the mass. 
+Magnetometers are very precise measuring instruments that can measure not only the force of magnetic fields created by magnetic materials such as ferromagnets but also sensitive enough to detect the magnetic field of the Earth itself and the very slight fluctuations of the field.
+The magnetometer works on the principle that the magnetic flux of the coil depends upon the orientation of the coil with respect to the magnetic field lines of the earth.
+![](https://images-na.ssl-images-amazon.com/images/I/61EhpRjLCyL._SX466_.jpg)
+Fig17.
