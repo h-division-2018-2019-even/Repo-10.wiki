@@ -42,7 +42,7 @@
 * The bot should have user-friendly interface.
 * The excavation bot should be cost effective.
 
-##1.2  Pair-Wise Comparison Chart:
+## 1.2  Pair-Wise Comparison Chart:
 
 |Goals|Efficiency|Durability|User-Friendly Interface|Cost-Effective|Score|
 |---|---|---|---|---|---|
