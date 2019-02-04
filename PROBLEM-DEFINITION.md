@@ -11,20 +11,20 @@
 
 |Questions for Clients|This Question helps the Designer to|
 |---|---|
-|What is the purpose of the Excavation Bot?|Identify client's objectives |
+|What is the purpose of the Excavation Bot?|The excavation bot can be used in lot of tasks like collection if samples,sand ,gravels and can store the information |
 |What type of Excavation Bot is required? Crawler, Backhoe, Suction or Drag line excavator?| |
-|What will be the approximate cost to make it?| |
-|How will this benefit the users?| |
-|What are the features expected in the model?||
-|What would be the maximum weight and dimensions for the model?| Identify Constraints|
-|What material should the bot be made up of?| |
-|How deep should the excavation bot dig at a time?| |
-|What is the required speed of the bot?| |
+|What will be the approximate cost to make it?|It costs around 2000 |
+|How will this benefit the users?|It will help to collect information about the material excavated |
+|What are the features expected in the model?|It should have user friendly interface,durable and efficient.|
+|What would be the maximum weight and dimensions for the model?|The weight should not exceed 650 grams |
+|What material should the bot be made up of?|The framework should be made up of strong plastic and the bucket should be aluweld |
+|How deep should the excavation bot dig at a time?|It should dig at a rate of 876 grams/hour |
+|What is the required speed of the bot?| The speed should at least be 100 m/hour|
 |What should be the speed of the arms of the bot?| |
-|What is the required strength/durability of the bot?| |
-|Should the bot be remote controlled or can be controlled by any computer?|Establish Functions|
+|What is the required strength/durability of the bot?| It should be unbreakable and the edges of bucket should be sharp enough and the bot should work at least for 2 years |
+|Should the bot be remote controlled or can be controlled by any computer?||
 |How should the device interact with the user?| |
-|What information can the bot extract?| |
+|What information can the bot extract?|The weight,type of material collected  |
 |How much data should be available to gather the information?||
 
                 Table 2. Information gathered from research and customer interaction
@@ -32,7 +32,7 @@
 |Observation and from Lit.Survey|Requirements|
 |---|---|
 |The weight the product| The weight should be about 650 grams. |
-|Based on cost of completing similar products in the market| Such products approximately cost around rupees 3000|
+|Based on cost of completing similar products in the market| Such products approximately cost around rupees 2000|
 |The framework of the body and arms should be strong enough to dig soil and other particles|The material generally used is strong plastic. |
 |Based on other similar products the rate of the movement of the model| It generally digs at a rate of 876 grams/hour.
 
