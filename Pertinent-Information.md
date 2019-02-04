@@ -1,12 +1,12 @@
 # EXCAVATION BOT
 ## INTRODUCTION
 ## What really is a bot?
-It is an automated application which is used to perform simpler or complex repetitive tasks. They are used because they reduce time as well as human effort.
+[2.1]It is an automated application which is used to perform simpler or complex repetitive tasks. They are used because they reduce time as well as human effort.
 There are numerous types of bot used for a variety of tasks. One of them is an Excavation Bot.
 ## About Excavation Bot:
 An Excavation Bot is an automated bot which is used to  collect soil, gravels, rocks of small dimensions which are used in many projects and in mining and other type of research activities .This type of bot is also used in space missions for example in moon mission which are usually unmanned and also in mars mission sent by The United States.
 #Need of excavation bot
-* Increased productivity and lower labor cost.
+[2.2]* Increased productivity and lower labor cost.
 * Fast operational speed .
 * Better quality of the work as compared to human efforts.
 
@@ -144,10 +144,10 @@ The magnetometer works on the principle that the magnetic flux of the coil depen
 Fig.17 
 
 # Reference and citations:
-* Article title- An Operation Space Approach to Robotic Excavation.
- Author -Sanjiv Singh(Robotics Institute ,Pittsburgh ).
+* [2.1] Article title- An Operation Space Approach to Robotic Excavation.
+        Author -Sanjiv Singh(Robotics Institute ,Pittsburgh ).
 
-* [Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
+* [2.2] [Brost]-R.C.Brost,Automatic Grasp Planning in the Presence of 
          Uncertainity.The international Journal of Robotics Research
          ,Vol 7.Feb.1998.
 
