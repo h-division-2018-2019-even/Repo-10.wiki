@@ -5,8 +5,10 @@
 There are numerous types of bot used for a variety of tasks. One of them is an Excavation Bot.
 ## About Excavation Bot:
 An Excavation Bot is an automated bot which is used to  collect soil, gravels, rocks of small dimensions which are used in many projects and in mining and other type of research activities .This type of bot is also used in space missions for example in moon mission which are usually unmanned and also in mars mission sent by The United States.
-#Need of excavation bot
-[2.2]* Increased productivity and lower labor cost.
+
+## Need of excavation bot
+
+* [2.2]Increased productivity and lower labor cost.
 * Fast operational speed .
 * Better quality of the work as compared to human efforts.
 
