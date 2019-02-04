@@ -36,22 +36,24 @@
 * Monitoring the Performance of the bot.
 * Detection of any obstacles.
 * The bot should have user-friendly interface.
+* Notify process completion
 
 ## 1.2  Pair-Wise Comparison Chart:
 
-|Goals|Monitoring Performance|Detection of Obstacles|User-Friendly Interface|Score|
+|Goals|Monitoring Performance|Detection of Obstacles|User-Friendly Interface|Notification|Score|
 |---|---|---|---|---|
-||***|1|1|2|
-||0|***|1|1|
-|User-Friendly Interface|0|0|***|0|
-
+|Monitoring Performance|***|1|1|1|3|
+|Detection of Obstacles|0|***|1|1|2|
+|User-Friendly Interface|0|0|***|1|1|
+|Notification|0|0|0|***|0|
 Therefore the objectives of an Excavation Bot according to their decreasing value of importance are:
 1. Monitoring the Performance
 2. Detection Of Obstacles
 3. User-Friendly Interface
+4. Notify process completion
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles and should have an User-friendly Interface.”
+“Design an Excavation Bot that should monitor its performance, detect any obstacles and should have an User-friendly Interface and notify process completion.”
 
 ## 1.3 Constraints:
 1. The cost should be at most 4000.
