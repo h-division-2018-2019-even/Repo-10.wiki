@@ -23,7 +23,8 @@ There is variety of excavation bots in the this world right now.Some of them are
   * Fig.2 
 
 * Back hoe-It has a bucket(which function as a hoe)facing the driver.It extracts soil by pulling it towards the driver before lifting.
-* Dragline -Bigger in size and slightly different.Used in large scale application such as mining and in civil engineering ![](http://i.ytimg.com/vi/bkHeRohfAjc/hqdefault.jpg)
+* Dragline -Bigger in size and slightly different.Used in large scale application such as mining and in civil engineering
+ ![](http://i.ytimg.com/vi/bkHeRohfAjc/hqdefault.jpg)
 
    Fig.3 Dragline excavator
 
