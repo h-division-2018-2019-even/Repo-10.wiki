@@ -41,7 +41,7 @@
 ## 1.2  Pair-Wise Comparison Chart:
 
 |Goals|Monitoring Performance|Detection of Obstacles|User-Friendly Interface|Notification|Score|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |Monitoring Performance|***|1|1|1|3|
 |Detection of Obstacles|0|***|1|1|2|
 |User-Friendly Interface|0|0|***|1|1|
