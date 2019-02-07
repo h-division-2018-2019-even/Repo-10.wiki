@@ -12,15 +12,15 @@
 |Questions for Clients|Answers|This Question helps the Designer to|
 |---|---|---|
 |What is the purpose of the Excavation Bot?|The excavation bot can be used in lot of tasks like collection if samples,sand ,gravels and can store the information |Identify client's objective|
-|What will be the approximate cost to make it?|It costs around 4000 ||
-|How will this benefit the users?|It will help to collect the material excavated ||
-|What are the features expected in the model?|It should have user friendly interface and sense the obstacles.||
+|What will be the approximate cost to make it?|It costs around 4000 |Identify client's objective|
+|How will this benefit the users?|It will help to collect the material excavated |Identify client's objective|
+|What are the features expected in the model?|It should have user friendly interface and sense the obstacles.|Identify client's objective|
 |What would be the maximum weight?|The weight should not exceed 1.5 kg |Identify Constraints|
-|How deep should the excavation bot dig?|It should dig at least 5 cm. ||
-|What is the required durability of the bot?| It should work for 3 hours continuously||
+|How deep should the excavation bot dig?|It should dig at least 5 cm. |Identify Constraints|
+|What is the required durability of the bot?| It should work for 3 hours continuously|Identify Constraints|
 |Should the bot be remote controlled or can be controlled by any computer?| It will be remote controlled|Establish Functions|
-|How should the device interact with the user?|It should input data from the user and indicate necessary messages and display message on process completion ||
-|What information can the bot extract?|The weight of material collected  ||
+|How should the device interact with the user?|It should input data from the user and indicate necessary messages and display message on process completion |Establish Functions|
+|What information can the bot extract?|The weight of material collected  |Establish Functions|
 
 
                 Table 2. Information gathered from research and customer interaction
