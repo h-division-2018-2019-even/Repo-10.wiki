@@ -46,7 +46,7 @@
 ## 1.2  Pair-Wise Comparison Chart:
 
 |Goals|Monitoring Performance|Detection of Obstacles|Interactive|User-Friendly Interface|Portable|Rugged|Score|
-|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|
 |Monitoring Performance|***|1|1|1|1|1|5|
 |Detection of Obstacles|0|***|1|1|1|1|4|
 |Interactive|0|0|***|1|1|1|3|
