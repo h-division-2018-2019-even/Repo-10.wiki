@@ -29,31 +29,41 @@
 |---|---|
 |The weight the product| The weight should be about 1.5 kilograms. |
 |Based on cost of completing similar products in the market| Such products approximately cost around rupees 4000|
+|Based on the mode of operation|The bot should be remote controlled. |
+|The power source required|It should work with both AC and DC supply |
 |The depth the bot can dig|The bot generally digs about 5 cm. |
 |Based on other similar products the storage capacity of the excavator| It approximately collects and stores about 100 grams|
 
 ## 1.1 Design Objectives:
-* Monitoring the Performance of the bot.
+
+* Monitoring the performance of the bot.
 * Detection of any obstacles.
+* The bot should be interactive in nature.
 * The bot should have user-friendly interface.
-* Notify process completion
+* The bot should be portable.
+* Rugged in nature
 
 ## 1.2  Pair-Wise Comparison Chart:
 
-|Goals|Monitoring Performance|Detection of Obstacles|User-Friendly Interface|Notification|Score|
-|---|---|---|---|---|---|
-|Monitoring Performance|***|1|1|1|3|
-|Detection of Obstacles|0|***|1|1|2|
-|User-Friendly Interface|0|0|***|1|1|
-|Notification|0|0|0|***|0|
+|Goals|Monitoring Performance|Detection of Obstacles|Interactive|User-Friendly Interface|Portable|Rugged|Score|
+|---|---|---|---|---|---|---|
+|Monitoring Performance|***|1|1|1|1|1|5|
+|Detection of Obstacles|0|***|1|1|1|1|4|
+|Interactive|0|0|***|1|1|1|3|
+|User-Friendly Interface|0|0|0|***|1|1|2|
+|Portable|0|0|0|0|***|1|1|
+|Rugged|0|0|0|0|0|***|0|
+
 Therefore the objectives of an Excavation Bot according to their decreasing value of importance are:
 1. Monitoring the Performance
 2. Detection Of Obstacles
-3. User-Friendly Interface
-4. Notify process completion
+3. Interactive in nature
+4. User-Friendly Interface
+5. Portable
+6. Rugged in nature
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles and should have an User-friendly Interface and notify process completion.”
+“Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature.”
 
 ## 1.3 Constraints:
 1. The cost should be at most 4000.
@@ -64,7 +74,7 @@ Based on the information gathered through interaction with client, initial surve
 6. The bot should work continuously for 3 hours.
 
 **Revised Problem Definition:** 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles and should have an User-friendly Interface. The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. ”
+“Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature. The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. ”
 
 
 ## 1.3 Functions:
@@ -78,6 +88,6 @@ Based on the information gathered through interaction with client, initial surve
 7. Indicate process completion
 
 **Revised Problem Definition:** 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles and should have an User-friendly Interface. The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. The excavation bot should navigate through remote control, lower the bucket to collect the material and move forward, sense any obstacles, raise the bucket if its hitting anything, execute the motion of the bucket and dump the material at specified point. It should display a message after process completion. ”
+“Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature.The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. The excavation bot should navigate through remote control, lower the bucket to collect the material and move forward, sense any obstacles, raise the bucket if its hitting anything, execute the motion of the bucket and dump the material at specified point. It should display a message after process completion. ”
 
  
