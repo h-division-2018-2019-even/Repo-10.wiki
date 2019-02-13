@@ -12,7 +12,23 @@
 * Collection of the excavated material in the storage
 * Process Completion
 
-## 
+## User Interaction-System Behavior Chart
+|S.No.|User Interaction|System Behavior|
+|---|---|---|
+|1.|Switch On|The Excavation Bot starts|
+|2.|User gives Directions/Commands|System reads the Commands and Directions|
+| | |The bot starts moving in the given direction and to the said location|
+| | |Indication given if any obstacle detected in the path|
+|3.|According to the indication of any obstacle, the bot is navigated safely|The Bot avoids any obstacles and reaches its destination point|
+|4.|The user gives command to excavate/dig|The bot starts digging the soil|
+| | |The excavated material i.e. soil, gravels, sand etc. are collected|
+| | |Moisture detection for the collected material is done|
+| | |It displays the moisture test results|
+|5.|The user gives command to excavate and collect the material if moisture test is successful|Material is excavated and collected|
+|6.|The user gives command to return to the source destination|The bot moves back to the source|
+|7.|The bot is commanded to lift down the arms and dump the collection in a storage| The bot dumps the collected material in the storage|
+| | |Process Completion message is displayed|
+|8.|Switch Off|The bot stops|
 
 ## Morphological Chart:
 
