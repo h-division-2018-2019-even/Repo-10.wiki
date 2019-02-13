@@ -11,6 +11,8 @@
 * Digging the soil and collecting it
 * Collection of the excavated material in the storage
 * Process Completion
+# Glass box
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Glass%20box.png)
 
 ## User Interaction-System Behavior Chart
 |S.No.|User Interaction|System Behavior|
