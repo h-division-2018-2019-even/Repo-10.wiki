@@ -2,19 +2,32 @@
 
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(7).png)
 
+## Main Functions:
+* Read Commands and Directions from user
+* Navigation of the Bot
+* Detection of obstacles
+* Sensing the moisture in soil
+* Lifting up/down the arms of the excavation bot
+* Digging the soil and collecting it
+* Collection of the excavated material in the storage
+* Process Completion
+
+## 
+
 ## Morphological Chart:
 
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(5).png)
+![]( https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(42).png)
 
 ## Designs:
-1. CAB(Type A)+ARMS(Type A)+BUCKET(Type B)+WHEELS(Type A)= Crawler Excavator
-![](https://p.globalsources.com/IMAGES/PDT/B0889043480/Hydraulic-Excavator.jpg) 
+1. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232017.jpg)
 
-2. CAB(Type D)+ARMS(Type B)+BUCKET(Type A)+WHEELS(Type B)= Backhoe Excavator
-![](https://images-na.ssl-images-amazon.com/images/I/715JnY18AVL._SX425_.jpg)
 
-3. CAB(Type B)+ARMS(Type D)+BUCKET(Type C)+WHEELS(Type A)= Dragline Excavator
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Dragline_excavator.png/300px-Dragline_excavator.png)
+2. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232021%20(2).jpg)
 
-4. CAB(Type C)+ARMS(Type C)+BUCKET(Type D)+WHEELS(Type C)= Suction Excavator
-![](https://www.forceoneltd.co.uk/suction-excavator/how-does-it-work_files/small_301.jpg)
+3. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232031.jpg)
+
+4. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232012.jpg)
