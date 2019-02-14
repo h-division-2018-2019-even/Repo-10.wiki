@@ -11,10 +11,14 @@
 * Digging the soil and collecting it
 * Collection of the excavated material in the storage
 * Process Completion
-# Glass box
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Glass%20box.png)
 
-## User Interaction-System Behavior Chart
+# Glass box
+![]( https://github.com/h-division-2018-2019-even/Repo-10/blob/master/glass.png)
+
+## FUNCTIONAL TREE
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Picture1.png)
+
+# User Interaction-System Behavior Chart
 |S.No.|User Interaction|System Behavior|
 |---|---|---|
 |1.|Switch On|The Excavation Bot starts|
