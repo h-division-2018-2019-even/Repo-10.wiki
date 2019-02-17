@@ -61,3 +61,5 @@ Keeping in mind the Scores the selected design is Design 1.
 
 # Functional Tree VS Sub-Components
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Picture1.png)
+VS
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/subc.png)
