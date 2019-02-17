@@ -41,15 +41,16 @@
 ![]( https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(42).png)
 
 ## Designs:
-1. Locomotion(Mean 4)+Digging(Mean 1)+Lifting(Mean 1)+Wireless Control(Mean 2)+Obstacle Detection(Mean 2)+Moisture Detection(Mean 1)
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232017.jpg)
+1. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/1D.jpg)
 
 
-2. Locomotion(Mean 3)+Digging((Mean 1 and Mean 2)+Lifting(Mean 3)+Wireless Control(Mean 2)+Obstacle Detection(Mean 2)+Moisture Detection(Mean 1)
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232021%20(2).jpg)
+2. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/2D.jpeg)
 
-3. Locomotion(Mean 2)+Digging((Mean 3)+Lifting(Mean 2)+Wireless Control(Mean 1)+Obstacle Detection(Mean 1)+Moisture Detection(Mean 1)
+3. 
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/3D.jpg)
+
+
+4. 
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232031.jpg)
-
-4. Conveyor belt excavator 
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190217_162251.jpg)
