@@ -52,14 +52,50 @@ Keeping in mind the Scores the selected design is Design 1.
 # Clustering of Functions and Sub-Functions:
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/glass.png)
 
-# List of Sub-functions:
-1. Navigation of Bot
-2. Obstacle Detection
-3. Moisture Detection
-4. Digging
-5. Storage
-
 # Functional Tree VS Sub-Components
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Picture1.png)
 VS
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/subc.png)
+
+# List of Sub-functions:
+1. Navigation of Bot
+2. Obstacle and Moisture Detection
+3. Digging
+4. Storage
+
+
+# Sub-System Interaction Table:
+
+||Subsystem 1|||
+|---|---|---|---|
+||Subsystem 2|Subsystem 3|Subsystem 4|
+|Energy Interaction|No|Yes|No|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|No|Yes|
+|Spatial Interaction|No|Yes|Yes|
+
+||Subsystem 2|||
+|---|---|---|---|
+||Subsystem 1|Subsystem 3|Subsystem 4|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|Yes|No|
+|Spatial Interaction|No|Yes|Yes|
+
+||Subsystem 3|||
+|---|---|---|---|
+||Subsystem 1|Subsystem 2|Subsystem 4|
+|Energy Interaction|Yes|No|Yes|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|No|Yes|
+|Spatial Interaction|Yes|No|Yes|
+
+||Subsystem 4|||
+|---|---|---|---|
+||Subsystem 1|Subsystem 2|Subsystem 3|
+|Energy Interaction|No|No|Yes|
+|Data Interaction|No|No|No|
+|Material Interaction|Yes|No|Yes|
+|Spatial Interaction|Yes|Yes|Yes|
+
+
