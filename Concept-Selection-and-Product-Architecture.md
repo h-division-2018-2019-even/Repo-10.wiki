@@ -50,7 +50,7 @@
 Keeping in mind the Scores the selected design is Design 1.
 
 # Clustering of Functions and Sub-Functions:
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/glass.png)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/GLSS.png)
 
 # Functional Tree VS Sub-Components
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Picture1.png)
