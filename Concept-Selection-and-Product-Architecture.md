@@ -32,7 +32,7 @@
 ||Rugged|+|It has a rough surface to endure the force while digging|
 ||||
 |2.|Monitoring Performance|+|Some action of the bot will be monitored|
-||Detection of Obstacle|++|Obstacle will be detected only at a greater range|
+||Detection of Obstacle|++|Obstacle will be detected at a greater range|
 ||Interactive|-|It does gives messages to user.It only indicates any obstacle and process completion|
 ||User Friendly Interface|+|It has some simple and some complex mechanism may be understandable to the user|
 ||Portable|-|It cannot be carried around easily|
