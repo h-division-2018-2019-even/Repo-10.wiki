@@ -45,3 +45,8 @@
 ||Portable|+|It is not heavy and can be carried easily but it has sophisticated components that need to be taken care of|
 ||Rugged|++|It has a very rough surface to endure the force while digging and carrying the material|
 ||||
+
+## Selected Design:
+Keeping in mind the Scores the selected design is Design 1.
+
+## Clustering of Functions and Sub-Functions:
