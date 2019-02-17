@@ -46,11 +46,12 @@
 
 
 2. 
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/2D.jpeg)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232031.jpg)
+
 
 3. 
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/3D.jpg)
 
 
 4. 
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232031.jpg)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/2D.jpeg)
