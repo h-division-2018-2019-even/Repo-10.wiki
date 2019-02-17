@@ -51,5 +51,4 @@
 3. Locomotion(Mean 2)+Digging((Mean 3)+Lifting(Mean 2)+Wireless Control(Mean 1)+Obstacle Detection(Mean 1)+Moisture Detection(Mean 1)
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232031.jpg)
 
-4. Locomotion(Mean 4)+Digging((Mean 4)+Lifting(Mean 2)+Wireless Control(Mean 2)+Obstacle Detection(Mean 3)+Moisture Detection(Mean 2)
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/IMG_20190213_232012.jpg)
+4. Conveyor belt excavator 
