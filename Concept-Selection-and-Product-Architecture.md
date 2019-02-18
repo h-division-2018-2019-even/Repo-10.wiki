@@ -60,42 +60,42 @@ VS
 # List of Sub-functions:
 1. Navigation of Bot
 2. Obstacle and Moisture Detection
-3. Digging
-4. Storage
-
+3. Digging and Storage
 
 # Sub-System Interaction Table:
 
-||Subsystem 1|||
+||Navigation Of the Bot|||
 |---|---|---|---|
-||Subsystem 2|Subsystem 3|Subsystem 4|
-|Energy Interaction|No|Yes|No|
-|Data Interaction|Yes|Yes|No|
-|Material Interaction|No|No|Yes|
-|Spatial Interaction|No|Yes|Yes|
+||Obstacle&Moisture Detection|Digging&Storage|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|Yes|
+|Spatial Interaction|No|Yes|
 
-||Subsystem 2|||
+Justification:
+When the bot is moving it has no energy interaction with obstacle&moisture detection as it only senses and sends back message therefore data interaction is present. As the bot uses sensors to detect obstacle/moisture of the soil/material hence it has material interaction but no spatial interaction.
+When the bot is moving it needs energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
+
+||Obstacle&Moisture Detection|||
 |---|---|---|---|
-||Subsystem 1|Subsystem 3|Subsystem 4|
-|Energy Interaction|No|No|No|
-|Data Interaction|Yes|Yes|No|
-|Material Interaction|No|Yes|No|
-|Spatial Interaction|No|Yes|Yes|
+||Navigation of Bot|Digging&Storage|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|Yes|
+|Spatial Interaction|No|Yes|
 
-||Subsystem 3|||
+Justification
+When the bot is moving it has no energy interaction with obstacle&moisture detection as it only senses and sends back message therefore data interaction is present. As the bot uses sensors to detect obstacle/moisture of the soil/material hence it has material interaction but no spatial interaction.
+Only when the user gets the message that there is no obstacle/moisture test is successful, data interaction is involved. Energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
+
+||Digging&Storage|||
 |---|---|---|---|
-||Subsystem 1|Subsystem 2|Subsystem 4|
-|Energy Interaction|Yes|No|Yes|
-|Data Interaction|Yes|Yes|No|
-|Material Interaction|No|No|Yes|
-|Spatial Interaction|Yes|No|Yes|
+||Navigation of Bot|Obstacle&Moisture Detection|
+|Energy Interaction|Yes|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|Yes|
+|Spatial Interaction|Yes|No|
 
-||Subsystem 4|||
-|---|---|---|---|
-||Subsystem 1|Subsystem 2|Subsystem 3|
-|Energy Interaction|No|No|Yes|
-|Data Interaction|No|No|No|
-|Material Interaction|Yes|No|Yes|
-|Spatial Interaction|Yes|Yes|Yes|
-
-
+Justification:
+When the bot is moving it needs energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
+Only when the user gets the message that there is no obstacle/moisture test is successful, data interaction is involved. Energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
