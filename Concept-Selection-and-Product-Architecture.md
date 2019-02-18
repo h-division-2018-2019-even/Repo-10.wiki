@@ -38,7 +38,7 @@
 ||Portable|-|It cannot be carried around easily|
 ||Rugged|+|It has a rough surface to endure the force while digging|
 ||||
-|3.|Monitoring Performance|++|Every action of the bot will be smoothly monitored|
+|4.|Monitoring Performance|++|Every action of the bot will be smoothly monitored|
 ||Detection of Obstacle|+|Obstacle will be detected only at a very near range|
 ||Interactive|+|It displays only some important messages/indication to user|
 ||User Friendly Interface|-|It has a complex mechanism difficult for user to understand|
