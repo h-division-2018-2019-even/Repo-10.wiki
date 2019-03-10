@@ -34,3 +34,18 @@
 |13|Moisture Detection Sensor| | |1| |
 |14|Nuts and Bolts|Steel||10||
 |15|LED|||5||
+# 3d Model of the system
+## Digging and storing
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Digger.png)
+## Movement of the bot
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Wheels.png)
+## Basic framework
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Base.png)
+## Supporting axle pin
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Pin.png)
+## Assembly of the different system 
+### Angle1
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Assembly.png)
+### Angle2
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Assembly3.png)
+
