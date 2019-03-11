@@ -2,7 +2,7 @@
 ## Digging and storing
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Digger.png)
 ## Movement of the bot
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Wheels.png)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(58).png)
 ## Basic framework
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Base.png)
 ## Supporting axle pin
