@@ -20,6 +20,8 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(47).png)
 ## Subsystem 3: Digging and Storing
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(46).png)
+## Complete system
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(23).png)
 
 # FLOWCHARTS:
 ## Subsystem 1 : Movement/Navigation of the Bot
@@ -28,6 +30,8 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(65).png)
 ## Subsystem 3: Digging and Storing
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(66).png)
+## Complete System
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(71).png)
 
 ## Billing:
 |S.No.|Part Name|Material with which part is made up of|Description about part|Quantity required|Fabrication Process if Needed|
