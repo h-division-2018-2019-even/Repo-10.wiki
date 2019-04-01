@@ -9,9 +9,11 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Pin.png)
 ## Assembly of the different system 
 ### Angle1
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Assembly.png)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(28).png)
 ### Angle2
-![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Assembly3.png)
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(29).png)
+### Angle3
+![](https://github.com/h-division-2018-2019-even/Repo-10/blob/master/Screenshot%20(30).png)
 
 # Circuit Diagrams:
 ## Subsystem 1 : Movement/Navigation of the Bot
