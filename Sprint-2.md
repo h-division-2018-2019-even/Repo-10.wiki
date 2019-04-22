@@ -26,9 +26,9 @@ int pos=0;
 void setup()
 
 {
+
     myservo.attach(10);
     Serial.begin(9600);
-
 }
 
  
