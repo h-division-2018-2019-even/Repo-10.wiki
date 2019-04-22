@@ -29,7 +29,6 @@ Program uploaded on Arduino IDE and App created using MIT Inventor App through w
   pinMode(9,OUTPUT); 
 
   Serial.begin(9600);
-
 }
 
 void loop()
