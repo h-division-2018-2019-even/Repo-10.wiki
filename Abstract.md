@@ -1,0 +1,5 @@
+This bot is designed to serve the purpose of the need statement "Excavation Bot". The bot can be controlled by a mobile application through bluetooth  and can excavate certain amount of soil/sand. The bot designed by us is feasible and portable. It has been made in such a way so that there is minimum use of complex mechanism and is easily understandable and has user friendly interface. The digging and the storage have been integrated as one system, i.e., we did not use another storage container that would increase the size and weight of bot. The control for the movement is easy using the commands of the mobile application.
+
+We used 60 rpm DC Motors for the movement of the bot and metal servo motor for the digging and storage at different angles. The framework of the bot is made up of foam sheet and is designed with car stickers. The digger can be moved down to dig and be moved up at proper angle to store the excavated material.
+
+It can be used as a prototype of a bigger model and the various mechanisms can be used for learning.
