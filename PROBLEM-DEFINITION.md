@@ -37,7 +37,6 @@
 ## 1.1 Design Objectives:
 
 * Monitoring the performance of the bot.
-* Detection of any obstacles.
 * The bot should be interactive in nature.
 * The bot should have user-friendly interface.
 * The bot should be portable.
@@ -47,20 +46,18 @@
 
 |Goals|Monitoring Performance|Detection of Obstacles|Interactive|User-Friendly Interface|Portable|Rugged|Score|
 |---|---|---|---|---|---|---|---|
-|Monitoring Performance|***|1|1|1|1|1|5|
-|Detection of Obstacles|0|***|1|1|1|1|4|
-|Interactive|0|0|***|1|1|1|3|
-|User-Friendly Interface|0|0|0|***|1|1|2|
-|Portable|0|0|0|0|***|1|1|
-|Rugged|0|0|0|0|0|***|0|
+|Monitoring Performance|***|1|1|1|1|4|
+|Interactive|0|***|1|1|1|3|
+|User-Friendly Interface|0|0|***|1|1|2|
+|Portable|0|0|0|***|1|1|
+|Rugged|0|0|0|0|***|0|
 
 Therefore the objectives of an Excavation Bot according to their decreasing value of importance are:
 1. Monitoring the Performance
-2. Detection Of Obstacles
-3. Interactive in nature
-4. User-Friendly Interface
-5. Portable
-6. Rugged in nature
+2. Interactive in nature
+3. User-Friendly Interface
+4. Portable
+5. Rugged in nature
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 “Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature.”
@@ -70,24 +67,23 @@ Based on the information gathered through interaction with client, initial surve
 2. The excavation bot should not exceed 1.5 kilograms.
 3. The Bot should dig at least as deep as 5 cm.
 4. The capacity of the bucket should be at least 100 grams.
-5. The storage where the material is collected should be at least 500 grams.
+5. The storage where the material is collected or the place where it is dumped should have at least 500 grams.
 6. The bot should work continuously for 3 hours.
 
 **Revised Problem Definition:** 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature. The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. ”
+“Design an Excavation Bot that should monitor its performance, should have an Interactive User-friendly Interface, portable and rugged in nature. The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage/dumping place. ”
 
 
 ## 1.3 Functions:
 
 1. Navigation through Remote- control.
 2. Lowering the Bucket and running the vehicle forward.
-3. Sensing any obstacles in the path.
-4. Raising the bucket while watching for hitting nothing at the delivery point
-5. Executing the motion of the bucket
-6. Dumping the loaded material at the specified storage.
-7. Indicate process completion
+3. Raising the bucket while watching for hitting nothing at the delivery point
+4. Executing the motion of the bucket
+5. Dumping the loaded material at the specified storage.
+6. Indicate process completion
 
 **Revised Problem Definition:** 
-“Design an Excavation Bot that should monitor its performance, detect any obstacles, should have an Interactive User-friendly Interface, portable and rugged in nature.The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage. The excavation bot should navigate through remote control, lower the bucket to collect the material and move forward, sense any obstacles, raise the bucket if its hitting anything, execute the motion of the bucket and dump the material at specified point. It should display a message after process completion. ”
+“Design an Excavation Bot that should monitor its performance, should have an Interactive User-friendly Interface, portable and rugged in nature.The Bot should not weigh more than 1.5 kilograms and it should cost not more than 4000, it should dig at least deep as 5 cm and carry 100 grams of the material and collect 500 grams in the storage/dumping place. The excavation bot should navigate through remote control, lower the bucket to collect the material and move forward,  raise the bucket if its hitting anything, execute the motion of the bucket and dump the material at specified point/dumping place. It should display a message after process completion. ”
 
  
