@@ -11,6 +11,6 @@
 |---|---|---|
 |1.|Ananya Choudhury|861|
 |2.|Aayush Rajwade|805|
-|3.|Ajay S. Bakshi|853|
+|3.|Ajay S.Bakshi|853|
 |4.|Abhishek Shinde|809|
 
