@@ -58,8 +58,8 @@ VS
 
 # Sub-System Interaction Table:
 
-||Navigation Of the Bot|||
-|---|---|---|---|
+||Navigation Of the Bot|
+|---|---|
 ||Digging&Storage|
 |Energy Interaction|Yes|
 |Data Interaction|Yes|
@@ -71,8 +71,8 @@ When the bot is moving it has no energy interaction with obstacle&moisture detec
 When the bot is moving it needs energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
 
 
-||Digging&Storage|||
-|---|---|---|---|
+||Digging&Storage|
+|---|---|
 ||Navigation of Bot|
 |Energy Interaction|Yes|
 |Data Interaction|Yes|
