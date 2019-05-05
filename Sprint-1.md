@@ -9,7 +9,7 @@
 
 ## Interaction Aspect Details:
 1. Material Interaction: Components and Base structure
-Foam Board(8mm), Arduino Mega 2560, 2 channekl relays(2), 2 DC Motors(60 rpm), Jumper Wires for connection, Bread Board, Bluetooth Module.
+Foam Board(8mm), Arduino Mega 2560, 2 channel relays(2), 2 DC Motors(60 rpm), Jumper Wires for connection, Bread Board, Bluetooth Module.
 2. Data Interaction:
 Program uploaded on Arduino IDE and App created using MIT Inventor App through which commands can be given to move forward, backwards, right, left or stop.
 3. Energy Interaction:
